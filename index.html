@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="Daniel Le">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Lexend+Deca&family=Lato">
+
+    <title>Results</title>
+  </head>
+  <body>
+    <form action="/html/results.html" method="GET">
+        <div>
+            <label>
+                First Name
+                <input type="text" name="fname" id="fname" placeholder="First Name" required>
+            </label>
+        </div>
+        <div>
+            <label>
+                Email
+                <input type="email" name="email" id="email" placeholder="Email" required>
+            </label>
+        </div>
+        <div>
+            <label>
+                Age
+                <input type="number" name="age" id="age" min="18" max="130" step="2" placeholder="Enter Age" required>
+            </label>
+        </div>
+        <div>
+            <label>
+                Birthday
+                <input type="date" name="date" id="date" required min="2022-01-01">
+            </label>
+        </div>
+        <div id="phone">
+            <label for="phoneNumber" style="margin-left: 48%;">Phone</label>
+            <input type="tel" name="phoneNumber" id="phoneNumber">
+        </div>
+        <div style="width: 94%;">
+            <span>Favorite Season:</span>
+        </div>
+        <div>
+            <label style="margin-left: 25%;">
+                Winter
+                <input type="checkbox" name="Winter" id="Winter">
+            </label>
+        </div>
+        <div>
+            <label style="margin-left: 25%;">
+                Summer
+                <input type="checkbox" name="Summer" id="Summer">
+            </label>
+        </div>
+        <div>
+            <span>Do you prefer Nightime or Daytime <br></span>
+            <label style="margin-top: 3%; margin-right: 30%; margin-left: 30%;">
+                Night
+                <input type="radio" name="preference" id="night" value="Night">
+            </label>
+            <label style="margin-top: 3%; margin-right: 30%; margin-left: 30%;">
+                Day
+                <input type="radio" name="preference" id="day" value="Day">
+            </label>
+        </div>
+        <div>
+            <label for="faveDay" style="width: 100%;margin-left: 35%;">Favorite Weekday</label>
+            <select name="faveDay" id="faveDay" multiple>
+                <option value="Monday">Monday</option>
+                <option label="Tuesday" value="Tuesday"></option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday" selected>Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+        </div>
+        <div>
+            <label>
+                User Name
+                <input type="text" name="username" id="username" placeholder="Username" required>
+            </label>
+        </div>
+        <div>
+            <label>
+                Password
+                <input type="password" name="password" id="password" placeholder="Password" required>
+            </label>
+        </div>
+        <div>
+            <textarea name="opinion" id="opinion">Tell us what you think</textarea>
+        </div>
+        <div>
+            <label for="url">URL</label>
+            <input type="url" name="webUrl" id="webUrl" style="margin-left: 23%; padding: 1%; width: 75%;">
+        </div>
+        <div style="margin-left: 30%;">
+            <label for="favecolor">Favorite Color</label>
+            <input type="color" name="favecolor" id="favecolor">
+        </div>
+        <input type="hidden" name="sessionID" id="sessionID" value="secretRandomNumberUsedtoManageTheSession">
+        <div style="width: 94%;">
+            <button type="reset" id="reset">Reset</button>
+            <button type="submit" id="submit">Submit</button>
+        </div>
+    </form>
+    <div id="upload">
+        <form action="/html/results.html" method="GET" enctype="multipart/form-data">
+            <input type="file" name="fileUpload" id="fileUpload">
+        </form>
+    </div>
+ </body>
+</html>
